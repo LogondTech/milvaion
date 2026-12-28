@@ -1,12 +1,6 @@
 name: SampleWorker Docker Build & Push
 
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - 'src/Workers/SampleWorker/**'
-      - 'src/Sdk/**'
-      - '**/Directory.Build.props'
   workflow_dispatch:
 
 jobs:

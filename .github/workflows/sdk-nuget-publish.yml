@@ -1,16 +1,6 @@
 name: SDK NuGet Publish
 
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - 'src/Sdk/**'
-      - '**/Directory.Build.props'
-  pull_request:
-    branches: [ master ]
-    paths:
-      - 'src/Sdk/**'
-      - '**/Directory.Build.props'
   workflow_dispatch:
 
 jobs:

@@ -1,12 +1,6 @@
 name: MaintenanceWorker Docker Build & Push
 
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - 'src/Workers/MilvaionMaintenanceWorker/**'
-      - 'src/Sdk/**'
-      - '**/Directory.Build.props'
   workflow_dispatch:
 
 jobs:
