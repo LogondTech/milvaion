@@ -1,12 +1,6 @@
 name: SqlWorker Docker Build & Push
 
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - 'src/Workers/SqlWorker/**'
-      - 'src/Sdk/**'
-      - '**/Directory.Build.props'
   workflow_dispatch:
 
 jobs:

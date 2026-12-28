@@ -1,15 +1,6 @@
 name: Milvaion API Docker Build & Push
 
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - 'src/Milvaion.Api/**'
-      - 'src/Milvaion.Application/**'
-      - 'src/Milvaion.Domain/**'
-      - 'src/Milvaion.Infrastructure/**'
-      - 'src/MilvaionUI/**'
-      - '**/Directory.Build.props'
   workflow_dispatch:
 
 jobs:

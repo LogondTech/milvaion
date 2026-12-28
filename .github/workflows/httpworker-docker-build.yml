@@ -1,12 +1,6 @@
 name: HttpWorker Docker Build & Push
 
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - 'src/Workers/HttpWorker/**'
-      - 'src/Sdk/**'
-      - '**/Directory.Build.props'
   workflow_dispatch:
 
 jobs:
